@@ -25,53 +25,103 @@ a{
 
 
 /* Header section  */
+
 header{
+    
     width: 100%;
     margin: auto;
-     position: sticky;
+    background-color: white;
+    
+    position: sticky;
     top: 0;
     z-index: 100;
-    /* background-color: aliceblue; */
-    background-color: transparent;
-    
-    
+
+    border-top: 1px solid rgba(0, 0, 0, 0.164);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.164);
 }
 
 .header-section{
     width: 100%;
-     border-top: 1px solid rgba(0, 0, 0, 0.164);
-    border-bottom: 1px solid rgba(0, 0, 0, 0.164);
-    /* background-color: azure; */
-  
+    max-width: 1200px;
+    margin: auto;
+   
 }
 
-/* NAVBAR  */
+
+
+/* Logo  */
+.main-logo{
+    font-size: clamp(18px,2vw,22px);
+    font-weight: 700;
+    letter-spacing: 2px;
+
+}
+
+/* Navbar  */
 .navbar{
-   max-width: 1400px;
-    padding: 25px;
-    display: flex;
+    width: 100%;
+    max-width: 1400px;
+
     margin: auto;
+    padding: 25px clamp(15px,2vw,30px);
+
+    display: flex;
     align-items: center;
     justify-content: space-between;
    
     background-color:transparent;
 }
 
-.logo{
-    font-size: clamp(15px,4vw,22px);
-    font-weight: 700;
-}
-
-/* Icons  */
-.icons{
-
-    /* background-color: blanchedalmond; */
-    /* padding: 8px; */
+/* Links  */
+.nav-links{
     display: flex;
+    align-items: center;
+    justify-content: center;
     gap: 25px;
-    font-size: 15px;
+
+    list-style: none;
+    font-size: 0.8rem;
 }
 
+/* Git-logo  */
+
+.fa-github{
+    width: 100%;
+    font-size: clamp(20px,2vw,28px);
+}
+
+
+/* Menu Toggle  */
+
+.menu-toggle{
+    display: none;
+    font-size: clamp(15px,3vw,30px);
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+
+/* Responsive Menu  */
+
+@media(max-width:768px){
+
+    .menu-toggle{
+        display: block;
+    }
+
+    .nav-links{
+        display: none;
+    }
+
+    .git-icon{
+        display: none;
+    }
+
+    .main-logo{
+        font-size: clamp(15px,3vw,30px);
+    }
+}
 
 /*********************
     Hero Section 
