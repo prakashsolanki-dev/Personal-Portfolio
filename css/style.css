@@ -16,14 +16,6 @@ a{
     color: black;
 }
 
-.main-container{
-    width: 90%;
-    max-width: 1400px;
-    margin: auto;
-    background-color: aliceblue;
-}
-
-
 /* Header section  */
 
 header{
@@ -123,6 +115,14 @@ header{
     }
 }
 
+
+
+.main-container{
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+    background-color: aliceblue;
+}
 /*********************
     Hero Section 
 **********************/
